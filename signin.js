@@ -18,7 +18,7 @@ const logIn = () => {
         )
 
         if(user){
-            window.location.href = 'dashboard.html'
+            window.location.href = 'market.html'
         }else{
             errorMsg.innerHTML = 'Email or password is incorrect'
             errorMsg.style.display = 'block'

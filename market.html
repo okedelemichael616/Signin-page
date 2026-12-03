@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MarketMate</title>
+    <link rel="stylesheet" href="market.css">
+</head>
+<body>
+    <header>
+        <h1>MarketMate.</h1>
+        <p>Your smarter market companion</p>
+    </header>
+    <main>
+        <section class="budget-card">
+            <h2>Set Your Budget</h2>
+            <input type="number" id="budgetInput"
+                placeholder="Enter your budget">
+            <button id="setBudget">Set Budget</button>
+        </section>
+        <section class="dashboard">
+            <div class="card">
+                <p>Your Budget</p>
+                <h2 id="totalBudget">₦0</h2>
+            </div>
+            <div class="card">
+                <p>Total Spent</p>
+                <h2 id="totalSpent">₦0</h2>
+            </div>
+
+            <div class="card">
+                <p>Remaining Balance</p>
+                <h2 id="remainingBalance">₦0</h2>
+            </div>
+
+        </section>
+
+        <section class="shopping-card">
+
+            <h2>Add Shopping Items</h2>
+
+            <input type="text" id="itemName"
+                placeholder="Enter item name">
+
+            <input type="number" id="itemPrice"
+                placeholder="Enter item price">
+
+            <button id="addItem">+ Add Item</button>
+
+            <h3>Your Shopping List</h3>
+
+            <div id="shoppingItems">
+                <p>No items added yet.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>MarketMate © 2026</p>
+    </footer>
+
+    <script src="market.js"></script>
+
+</body>
+</html>
